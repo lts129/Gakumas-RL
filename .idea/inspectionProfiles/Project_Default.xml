@@ -1,0 +1,37 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="numpy" />
+          <option value="opencv-python" />
+          <option value="xformers" />
+          <option value="open3d" />
+          <option value="huggingface-hub" />
+          <option value="einops" />
+          <option value="trimesh" />
+          <option value="pillow" />
+          <option value="gdown" />
+          <option value="imageio" />
+          <option value="spconv-cu118" />
+          <option value="timm" />
+          <option value="omegaconf" />
+          <option value="evo" />
+          <option value="pytoml" />
+          <option value="tensorboard" />
+          <option value="scikit-image" />
+          <option value="dill" />
+          <option value="easydict" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyStubPackagesAdvertiser" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="pandas" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
